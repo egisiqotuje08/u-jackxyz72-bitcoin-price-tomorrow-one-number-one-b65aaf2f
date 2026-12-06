@@ -7,7 +7,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // One number, dated flow drivers, invalidation as a condition not a price.
-const TEXT = "$39,500. November's -$6.20B spot-ETF outflow and a Fear & Greed of 9 keep bids absent, so the thin Sunday tape drifts through Saturday's low before Monday's reopen; invalid on a daily close back above Saturday's closing level.";
+const TEXT = "$39,500. The $3.79B Dec 4-5 liquidation flush and November's -$6.20B ETF outflow leave no spot bid, so thin Sunday books slide through Saturday's low by the 00:00 UTC close; invalid on a daily close back above Saturday's closing level.";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(outDir, { recursive: true });
